@@ -1,0 +1,5 @@
+Sneha Patil
+MCA, 2022
+2 years of experience in frontend development.
+Skills: JavaScript, React, HTML, CSS, Tailwind, Git
+Worked on e-commerce dashboards and UI components.

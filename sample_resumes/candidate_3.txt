@@ -1,0 +1,5 @@
+Amit Kumar
+B.Tech in Computer Science, 2021
+4 years of experience in full stack development.
+Skills: Python, Flask, React, PostgreSQL, Docker, AWS, Git, REST API
+Led a team of 3 developers on an internal inventory management tool.

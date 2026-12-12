@@ -1,0 +1,5 @@
+Rahul Verma
+B.Tech in Computer Science, 2023
+3 years of experience as a backend developer.
+Skills: Python, Django, REST API, PostgreSQL, Docker, Git, AWS
+Built and maintained microservices handling 10k+ daily requests.
